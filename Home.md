@@ -2,9 +2,6 @@ Welcome to the magiccooler wiki!
 
 
 
-##TODO LIST - AC CIRCUIT
-- Build master control panel w/ GFCI breaker and wires coming out
-- Connect 
 
 ##TODO LIST - PHYSICAL
 - Hang speakers from sides in a reliable manner (won't fall off!)
