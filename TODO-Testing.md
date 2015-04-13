@@ -1,1 +1,3 @@
-Testing
+- Measure max drive current on outputs driving a relay
+- Measure Vdd current draw driving 10 outputs on relays, LEDs and 2 larger speakers
+- Measure voltage output on Speakers
