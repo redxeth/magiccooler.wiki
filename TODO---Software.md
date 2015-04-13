@@ -1,4 +1,3 @@
-###TODO LIST - SOFTWARE
 -	Reduce from 12 LED/relays back to 10
 -	Update per-song LED/relay array to per multiples notes to be assigned to each LED/relay (in case user song has more than 10 notes or they only want to use 2-3 lights for some reason).
 -	Make a structure data type to contain all songs with their corresponding metadata (bpm, song name, per-led/relay array, number of notes) to permit another function that can play any songs loaded.   
