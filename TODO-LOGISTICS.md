@@ -1,0 +1,1 @@
+- Get reimbursement from FYM -- Keep all receipts! -- submit to Amy as TERA expense-- see Daniel
