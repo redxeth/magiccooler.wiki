@@ -9,4 +9,4 @@ For now mainly a page to help coordinate the work on the Magic Cooler!
 - 4/9/15: Nikki put together a couple more kits for kids to use to program songs
 - 4/9/15: Teensy PWM output can directly drive one black speaker!  Not sure of both at once
 - 4/9/15:  Need to test out that Teensy can drive 10 relays AND 2 speakers at the same time. It would be best to measure the current first before burning the board.
-- 4/13/15: Github page created.  Some software edits made.
+- 4/11/15: Github page created.  Some software edits made.
