@@ -4,3 +4,4 @@
 -	Investigate how many songs can be loaded in RAM and whether some should be loaded into ROM (flash) instead (use const).
 -	Update main song player to play all songs, one after the other.
 -	Remove the use of pin 13 so that Teensy built-In LED doesn’t light.WARE
+-       Make song output go to 2 channels so each speaker can be driven independently
