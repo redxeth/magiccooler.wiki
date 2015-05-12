@@ -1,2 +1,2 @@
-- Build master control panel w/ GFCI breaker and wires coming out
-- Connect 
+- (DONE) Build master control panel w/ GFCI breaker and wires coming out
+- (DONE) Connect 
